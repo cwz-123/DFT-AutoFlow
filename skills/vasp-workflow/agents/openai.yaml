@@ -1,0 +1,4 @@
+interface:
+  display_name: "DFT-AutoFlow · 材料计算"
+  short_description: "检查 VASP 收敛、核对 Slurm 作业和核时预算，规划下一步计算"
+  default_prompt: "使用 $vasp-workflow 检查当前项目的作业状态与收敛证据，列出可以接力的任务。"
