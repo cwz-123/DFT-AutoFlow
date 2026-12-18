@@ -1,0 +1,10 @@
+__pycache__/
+.env*
+*.pem
+*.key
+POTCAR*
+WAVECAR*
+CHGCAR*
+OUTCAR*
+vasprun.xml*
+runs/

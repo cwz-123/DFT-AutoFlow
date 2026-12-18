@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 276" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>作业退出后还需要检查什么？</title>
+<rect width="1080" height="276" rx="22" fill="#10253b"/>
+<g fill="#f4f9fc"><text x="38" y="54" font-size="30" font-weight="bold">从队列到下一项计算</text><text x="822" y="52" fill="#7be4c7" font-size="18" letter-spacing="2">DFT-AUTOFLOW</text></g>
+<path d="M50 101H1020" stroke="#52718a" stroke-width="2"/>
+<g fill="#75e0c2"><circle cx="50" cy="101" r="8"/><circle cx="309" cy="101" r="8"/><circle cx="568" cy="101" r="8"/><circle cx="827" cy="101" r="8"/></g>
+<g fill="#fff" font-size="23" font-weight="bold"><text x="38" y="149">01　核实作业</text><text x="297" y="149">02　逐帧检查</text><text x="556" y="149">03　复核结构</text><text x="815" y="149">04　安排接力</text></g>
+<g fill="#c5d8ea" font-size="18"><text x="38" y="185">队列与记账记录</text><text x="297" y="185">电子收敛与原子受力</text><text x="556" y="185">末帧坐标与晶格</text><text x="815" y="185">依赖关系与剩余核时</text></g>
+<g fill="#7be4c7" font-size="17"><text x="38" y="238">squeue / sacct</text><text x="297" y="238">OUTCAR</text><text x="556" y="238">XML / CONTCAR</text><text x="815" y="238">Slurm</text></g></svg>
